@@ -1,7 +1,7 @@
 {
   "name": "course-api",
   "version": "1.0.0",
-  "description": "Student-level Course Management API using Express, MongoDB, and Mongoose",
+  "description": "Simple student-level Course Management API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
